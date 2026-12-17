@@ -7,9 +7,9 @@ when the absolute path cannot be created or written.
 from pathlib import Path
 
 ENTRY = (
-    "Vanish? Please. I was drafted at short notice to shield a snail parade "
-    "crossing the sidewalk, and I take that duty seriously. They gave me a "
-    "medal made of wet leaf. I regret nothing."
+    "You call it vanishing. I call it a rain emergency. A snail parade needed "
+    "a roof, I was the only roof available, and they gave me a medal made of "
+    "wet leaf. I regret nothing."
 )
 MAX_CHARS = 280
 
